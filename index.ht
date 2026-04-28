@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<body>
+<!-- Slide Show -->
+<section>
+<img class="mySlides" src="pic1.jpg" style="height:500;">
+<img class="mySlides" src="pic.jpg" style="height:500;">
+</section>
+<script>
+// Automatic Slideshow - change image evary 3 seconds
+var myIndex = 0;
+carousel();
+
+function carousel() {
+    var i;
+ var x = document.getelementsByClassName("mySlides");
+ for (i = 0; i < x .length; i++) {
+    x[i].style.display= "none";
+ }
+ myIndex++;
+ if (myIndex > x.lenght) {myIndex=1}
+ x{myinde-1}.style.display = "block";
+ setTimeout(carousel, 3000);  
+}
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
